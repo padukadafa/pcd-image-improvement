@@ -850,35 +850,6 @@ python process.py
 5. **Std Pixel Sesudah**:
    - Untuk Low illumination: diharapkan lebih tinggi (kontras lebih baik)
 
----
-
-## Optimisasi dan Pengembangan
-
-### Kemungkinan Perbaikan:
-
-1. **Parameter Tuning:**
-
-   - Sesuaikan parameter CLAHE, denoising untuk setiap kategori
-   - Gunakan parameter berbeda untuk Blur, Low illumination, dan Shadow
-
-2. **Machine Learning:**
-
-   - Gunakan deep learning (CNN) untuk enhancement
-   - Training model khusus per kategori
-
-3. **Multi-Scale Processing:**
-
-   - Proses gambar pada multiple resolusi
-   - Kombinasikan hasil untuk detail lebih baik
-
-4. **Advanced Metrics:**
-
-   - Tambahkan LPIPS (Learned Perceptual Image Patch Similarity)
-   - Gunakan VIF (Visual Information Fidelity)
-
-5. **Parallel Processing:**
-   - Gunakan multiprocessing untuk mempercepat
-   - GPU acceleration dengan CUDA
 
 ---
 
@@ -905,23 +876,3 @@ python process.py
    - Cek dimensi gambar input dan ground truth
    - Pastikan data_range parameter sesuai
 
----
-
-## Credits
-
-**Author**: [Your Name]  
-**Date**: 7 Desember 2025  
-**Purpose**: Image Enhancement and Quality Evaluation System  
-**Libraries**: OpenCV, NumPy, Pandas, Scikit-Image, Matplotlib, Rich
-
----
-
-## License
-
-[Specify your license here]
-
----
-
-## Contact
-
-For questions or issues, please contact: [your-email@example.com]
